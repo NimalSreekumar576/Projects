@@ -68,6 +68,12 @@ These become the `check(...)` lines in the testbench. Because the Python model a
 - Registers `x0` to `x31` only (not ABI names like `t0`).
 - Memory checks cover words the program stored to; registers are all checked, so an unexpected write to any register is caught.
 
+## Results
+
+- All checks pass in Vivado simulation along with waveforms and related proofs are provided in **Docs file**
+- With the example of addition operation taking place in the register reg[1].
+
+
 ## Troubleshooting
 
 - **Vivado still shows old results:** sources were copied into the project (see setup step 4), or you did not relaunch the simulation.
