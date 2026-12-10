@@ -8,13 +8,13 @@ Supported instructions (14): `add sub and or slt | addi andi ori | lw sw | beq b
 
 | File | Role | Edited by |
 |---|---|---|
-| `program.asm` | The program the core runs (assembly) | **You** |
+| `program.asm` | The program the core runs (assembly) | personal |
 | `build.py` | Assembles `program.asm`, rewrites `imem.v`, computes expected results, rewrites the testbench checks | Nobody (run it) |
-| `assembler.py` | Assembly -> machine code (used by `build.py`) | Nobody |
+| `assembler.py` | Assembly -> machine code (used by `build.py`) | - |
 | `imem.v` | Instruction memory. The program section is **auto-generated** | `build.py` |
 | `tb_riscv_top.v` | Self-checking testbench. Cycle count, final PC and all checks are **auto-generated** | `build.py` |
-| `alu.v` `regfile.v` `imm_gen.v` `control.v` `dmem.v` `riscv_top.v` | The processor | You (when developing the core) |
-| `rebuild.tcl` | Optional: rebuild + simulate with one command from the Vivado Tcl console | Nobody |
+| `alu.v` `regfile.v` `imm_gen.v` `control.v` `dmem.v` `riscv_top.v` | The processor | personal (when developing the core) |
+| `rebuild.tcl` | Optional: rebuild + simulate with one command from the Vivado Tcl console | - |
 
 Never edit the text between `BEGIN AUTO-GENERATED` and `END AUTO-GENERATED` markers; the next build overwrites it.
 
